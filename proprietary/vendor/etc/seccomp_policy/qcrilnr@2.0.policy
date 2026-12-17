@@ -117,3 +117,4 @@ eventfd2: 1
 fchownat: 1
 inotify_rm_watch: 1
 shutdown: 1
+execveat: 1
